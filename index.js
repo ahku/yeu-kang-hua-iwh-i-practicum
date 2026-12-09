@@ -11,8 +11,6 @@ app.use(express.json());
 // * Please DO NOT INCLUDE the private app access token in your repo. Don't do this practicum in your normal account.
 const PRIVATE_APP_ACCESS = process.env.PRIVATE_APP_ACCESS;
 
-console.log(Boolean(process.env.PRIVATE_APP_ACCESS));
-
 // TODO: ROUTE 1 - Create a new app.get route for the homepage to call your custom object data. Pass this data along to the front-end and create a new pug template in the views folder.
 app.get("/", async (req, res) => {
   const pets = "https://api.hubapi.com/crm/v3/objects/2-74510241";
@@ -28,7 +26,6 @@ app.get("/", async (req, res) => {
       },
     });
     const data = resp.data.results;
-    console.log({ data });
     res.render("contacts", {
       title: "Pets | Integrating with HubSpot I Practicumm",
       data,

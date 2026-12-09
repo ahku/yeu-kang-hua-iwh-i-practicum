@@ -26,7 +26,7 @@ app.get("/", async (req, res) => {
       },
     });
     const data = resp.data.results;
-    res.render("contacts", {
+    res.render("homepage", {
       title: "Pets | Integrating with HubSpot I Practicumm",
       data,
     });

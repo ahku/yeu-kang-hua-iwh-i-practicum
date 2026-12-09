@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d85983ff-e78b-4dde-869c-ecbd18cf25f0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/public/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/views/contacts.pug" beforeDir="false" afterPath="$PROJECT_DIR$/views/contacts.pug" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="DBNavigator.Project.Workspace.Settings">
+    <assistant-settings>
+      <credential-settings>
+        <credentials />
+      </credential-settings>
+      <profile-settings>
+        <profiles />
+      </profile-settings>
+      <mcp-server-settings>
+        <workspace-integration value="false" />
+        <mcp-servers />
+        <mcp-tool-approvals />
+      </mcp-server-settings>
+    </assistant-settings>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ahku&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ahku/yeu-kang-hua-iwh-i-practicum.git&quot;,
+    &quot;accountId&quot;: &quot;9b23ebb3-23b7-4f8e-9e48-18b9858bdea0&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000122560719" />
+      <entry key="MS500" value="1.041463910644346" />
+      <entry key="S2" value="1.4525392122306986" />
+      <entry key="S5" value="1.8705260613063501" />
+      <entry key="S10" value="2.6233366864619687" />
+      <entry key="S30" value="5.696451308428216" />
+      <entry key="S60" value="9.956705609663073" />
+      <entry key="M2" value="17.338357159562896" />
+      <entry key="M5" value="35.19963367029434" />
+      <entry key="M10" value="53.192821929181136" />
+      <entry key="M15" value="63.69767493416512" />
+      <entry key="M30" value="78.84183651142506" />
+      <entry key="H1" value="89.10939141968345" />
+      <entry key="H2" value="95.17546826953765" />
+      <entry key="H4" value="98.48547984965577" />
+      <entry key="D1" value="101.39935724164289" />
+      <entry key="W1" value="101.91381988861218" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.1634075413995728E-301" />
+      <entry key="S2" value="5.840270582669226E-76" />
+      <entry key="S5" value="8.0644209181878E-31" />
+      <entry key="S10" value="8.980212090027604E-16" />
+      <entry key="S30" value="9.64781272163378E-6" />
+      <entry key="S60" value="0.003106092844802895" />
+      <entry key="M2" value="0.05573483451478216" />
+      <entry key="M5" value="0.32084173039349334" />
+      <entry key="M10" value="0.6371347361825489" />
+      <entry key="M15" value="0.8595863905853578" />
+      <entry key="M30" value="1.2481227105723485" />
+      <entry key="H1" value="1.5587933294245033" />
+      <entry key="H2" value="1.7595845389484492" />
+      <entry key="H4" value="1.8743168372939003" />
+      <entry key="D1" value="1.9782433139265931" />
+      <entry key="W1" value="1.996871404340976" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.500867306135524E-4" />
+      <entry key="MS500" value="0.20631722288977988" />
+      <entry key="S2" value="0.9006072772533948" />
+      <entry key="S5" value="1.5406963418915978" />
+      <entry key="S10" value="2.414290140334691" />
+      <entry key="S30" value="5.590562824972675" />
+      <entry key="S60" value="9.884998687661025" />
+      <entry key="M2" value="17.342135070014866" />
+      <entry key="M5" value="35.48971452043891" />
+      <entry key="M10" value="53.81033547702712" />
+      <entry key="M15" value="64.5424820088103" />
+      <entry key="M30" value="80.08122505674216" />
+      <entry key="H1" value="90.6633133768193" />
+      <entry key="H2" value="96.93245874277673" />
+      <entry key="H4" value="100.35845499935097" />
+      <entry key="D1" value="103.3773702514352" />
+      <entry key="W1" value="103.91065822174794" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NEVLbFQfLsNts6SRpFkcy19Ndb" />
+  <component name="ProjectViewFrontendState">
+    <option name="autoscrollToSource" value="true" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;working-branch&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/yeuhua/Sites/localhost/yeu-kang-hua-iwh-i-practicum&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.dev.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.prettier&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/yeuhua/Applications/PhpStorm 2026.3.1.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.dev" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PS-263.8311.189" />
+        <option value="bundled-php-predefined-a98d8de5180a-e98621204811-com.jetbrains.php.sharedIndexes-PS-263.8311.189" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d85983ff-e78b-4dde-869c-ecbd18cf25f0" name="Changes" comment="" />
+      <created>1796812159489</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796812159489</updated>
+      <workItem from="1796812160648" duration="326000" />
+      <workItem from="1796813231594" duration="3955000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

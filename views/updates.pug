@@ -7,4 +7,16 @@ html
     body
       .container
         h1 Add a pet
+        a(href="/") Back to pets
+        .add-form
+          form(method="POST", action="/update-cobj")
+            div
+              label(for="name") Name
+              input(type="text", id="name", name="name")
+            div
+              label(for="species") Species
+              input(type="text", id="species", name="species")
+            div
+              label(for="age") Age
+              input(type="number", id="age", name="age")
 

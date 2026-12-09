@@ -44,7 +44,28 @@ app.get("/update-cobj", (req, res) => {
 
 // * Code for Route 2 goes here
 
-// TODO: ROUTE 3 - Create a new app.post route for the custom objects form to create or update your custom object data. Once executed, redirect the user to the homepage.
+app.post("/update-cobj", async (req, res) => {
+  const newPet = {
+    properties: {
+      name: req.body.name,
+      species: req.body.species,
+      age: req.body.age,
+    },
+  };
+
+  const pets = `https://api.hubapi.com/crm/v3/objects/2-74510241`;
+  const headers = {
+    Authorization: `Bearer ${PRIVATE_APP_ACCESS}`,
+    "Content-Type": "application/json",
+  };
+
+  try {
+    await axios.post(pets, newPet, { headers });
+    res.redirect("/");
+  } catch (err) {
+    console.error(err);
+  }
+});
 
 // * Code for Route 3 goes here
 
